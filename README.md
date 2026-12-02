@@ -4,7 +4,7 @@
 
 ### Fine-tuning a small LLM for biomedical question answering, benchmarked against its base model and a frontier API model
 
-[![CI](https://github.com/abdulahadwork-code/Fine-tuned-LLM-with-LoRA-benchmarking/actions/workflows/ci.yml/badge.svg)](https://github.com/abdulahadwork-code/Fine-tuned-LLM-with-LoRA-benchmarking/actions/workflows/ci.yml)
+[![CI](https://github.com/ayushpremrocks/PubMedQA-QLoRA/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushpremrocks/PubMedQA-QLoRA/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-QLoRA-ee4c2c?logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/🤗-Transformers%20%7C%20PEFT-yellow)
@@ -126,8 +126,8 @@ models use greedy decoding. Unparseable outputs and API errors count as **incorr
 ### 1. Install
 
 ```bash
-git clone https://github.com/abdulahadwork-code/Fine-tuned-LLM-with-LoRA-benchmarking.git
-cd Fine-tuned-LLM-with-LoRA-benchmarking
+git clone https://github.com/ayushpremrocks/PubMedQA-QLoRA.git
+cd PubMedQA-QLoRA
 python -m venv .venv
 # Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # or the CUDA build from pytorch.org
@@ -164,8 +164,8 @@ domain-llm benchmark -c configs/qlora.yaml -s "benchmark.systems=[base, finetune
 <summary><b>Run on Google Colab (free GPU)</b></summary>
 
 ```python
-!git clone https://github.com/abdulahadwork-code/Fine-tuned-LLM-with-LoRA-benchmarking.git
-%cd Fine-tuned-LLM-with-LoRA-benchmarking
+!git clone https://github.com/ayushpremrocks/PubMedQA-QLoRA.git
+%cd PubMedQA-QLoRA
 !pip install -e ".[all]"
 !domain-llm prepare-data -c configs/qlora.yaml
 !domain-llm train -c configs/qlora.yaml
@@ -306,8 +306,8 @@ Research and educational project. **Not a medical device.** Do not use it for cl
 
 ## 👤 Author
 
-**Abdul Ahad** · [GitHub](https://github.com/abdulahadwork-code)
+**Created by Ayush Prem** · [GitHub](https://github.com/ayushpremrocks)
+
 
 Licensed under the [MIT License](LICENSE).
-#   P u b M e d Q A - Q L o R A  
- 
+#
